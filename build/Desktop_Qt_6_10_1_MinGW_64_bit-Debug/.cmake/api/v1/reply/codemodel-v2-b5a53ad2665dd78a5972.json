@@ -1,0 +1,205 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-746146ca445916aea1e2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Frontend_rulliera",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-79580f3454ed73eaf76d.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-dacf31fe85e3db1d8303.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-e0b206556872f735b7f9.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-ed1fc83af22d778c9fd3.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-387fda5627967c0e397f.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera-Debug-57d150aa0ca753360fc1.json",
+					"name" : "appFrontend_rulliera",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_autogen-Debug-23cda6810e9250d195d1.json",
+					"name" : "appFrontend_rulliera_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_autogen_timestamp_deps-Debug-984c91afecbb3af9cc61.json",
+					"name" : "appFrontend_rulliera_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_copy_qml-Debug-c912bf9df601841abaa1.json",
+					"name" : "appFrontend_rulliera_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_copy_res-Debug-f12e7a449ae830c9885f.json",
+					"name" : "appFrontend_rulliera_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_qmlimportscan-Debug-7ab3917e27d8656a94c8.json",
+					"name" : "appFrontend_rulliera_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_qmllint-Debug-c4d98f7995043120cc44.json",
+					"name" : "appFrontend_rulliera_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_qmllint_json-Debug-37fff4c919c22175b020.json",
+					"name" : "appFrontend_rulliera_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_qmllint_module-Debug-a8d5329337bbd588b400.json",
+					"name" : "appFrontend_rulliera_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appFrontend_rulliera_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appFrontend_rulliera_qmltyperegistration-Debug-6257710f6d857aa92b64.json",
+					"name" : "appFrontend_rulliera_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-ca29768f0684f0332258.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appFrontend_rulliera_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appFrontend_rulliera_aotstats_target-Debug-ba94c0c37c1c9c6e304c.json",
+					"name" : "module_appFrontend_rulliera_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/zarat/Documents/Frontend_rulliera"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

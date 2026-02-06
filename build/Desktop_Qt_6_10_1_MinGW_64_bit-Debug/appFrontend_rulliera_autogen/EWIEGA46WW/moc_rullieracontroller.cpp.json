@@ -1,0 +1,95 @@
+{
+    "classes": [
+        {
+            "className": "RullieraController",
+            "lineNumber": 7,
+            "object": true,
+            "qualifiedClassName": "RullieraController",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pezzi",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 19,
+                    "name": "pezziAggiornati",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "dataOra",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 20,
+                    "name": "dataOraAggiornato",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "quantita",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 21,
+                    "name": "quantitaAggiornato",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "stato",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 22,
+                    "name": "statoAggiornato",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 23,
+                    "name": "finished",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 14,
+                    "name": "start",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 15,
+                    "name": "stop",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "rullieracontroller.h",
+    "outputRevision": 69
+}

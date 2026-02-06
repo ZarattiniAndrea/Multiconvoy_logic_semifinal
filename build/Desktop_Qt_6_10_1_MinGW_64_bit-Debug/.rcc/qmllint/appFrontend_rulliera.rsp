@@ -1,0 +1,14 @@
+--bare
+-I
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
+-I
+C:/Qt/6.10.1/mingw_64/qml
+--resource
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_Frontend_rulliera.qrc
+--resource
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appFrontend_rulliera_raw_qml_0.qrc
+--resource
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appFrontend_rulliera_raw_res_0.qrc
+C:/Users/zarat/Documents/Frontend_rulliera/Main.qml
+C:/Users/zarat/Documents/Frontend_rulliera/secondpage.qml
+C:/Users/zarat/Documents/Frontend_rulliera/MainPage.qml

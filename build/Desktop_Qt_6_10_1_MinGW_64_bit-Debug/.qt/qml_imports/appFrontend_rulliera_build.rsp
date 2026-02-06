@@ -1,0 +1,15 @@
+-rootPath
+C:/Users/zarat/Documents/Frontend_rulliera
+-cmake-output
+-output-file
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/qml_imports/appFrontend_rulliera_build.cmake
+-importPath
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Frontend_rulliera
+-importPath
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.10.1/mingw_64/qml
+-qrcFiles
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_Frontend_rulliera.qrc
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appFrontend_rulliera_raw_qml_0.qrc
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appFrontend_rulliera_raw_res_0.qrc

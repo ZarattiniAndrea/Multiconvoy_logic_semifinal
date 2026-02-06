@@ -1,0 +1,3 @@
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/appFrontend_rulliera_autogen/include/../EWIEGA46WW/moc_dbset.cpp.json
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/appFrontend_rulliera_autogen/include/../EWIEGA46WW/moc_rullieracontroller.cpp.json
+C:/Users/zarat/Documents/Frontend_rulliera/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/appFrontend_rulliera_autogen/include/../EWIEGA46WW/moc_rullieramodel.cpp.json

@@ -1,0 +1,7 @@
+module Frontend_rulliera
+typeinfo appFrontend_rulliera.qmltypes
+prefer :/qt/qml/Frontend_rulliera/
+Main 254.0 Main.qml
+MainPage 254.0 MainPage.qml
+depends QtQuick
+

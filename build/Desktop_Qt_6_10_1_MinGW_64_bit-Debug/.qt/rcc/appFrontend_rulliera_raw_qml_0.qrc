@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/Frontend_rulliera/">
+    <file alias="Main.qml">C:/Users/zarat/Documents/Frontend_rulliera/Main.qml</file>
+    <file alias="secondpage.qml">C:/Users/zarat/Documents/Frontend_rulliera/secondpage.qml</file>
+    <file alias="MainPage.qml">C:/Users/zarat/Documents/Frontend_rulliera/MainPage.qml</file>
+  </qresource>
+</RCC>
+
